@@ -2,7 +2,7 @@ import asyncio
 from autogen_agentchat.agents import AssistantAgent
 from autogen_ext.models.openai import OpenAIChatCompletionClient
 import os
-from dotenv import load_dotenv
+from dotenv import load_dotenv 
 load_dotenv()
 
 openai_api_key=os.getenv("OPENAI_API_KEY")
